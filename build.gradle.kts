@@ -31,7 +31,7 @@ plugins {
     id("maven-publish")
     id("signing")
     id("com.gradleup.nmcp.aggregation").version("1.6.2")
-    id("io.micronaut.library") version "5.0.2"
+    id("io.micronaut.library") version "5.1.0"
     id("jacoco")
     id("org.sonarqube") version "7.6.0.18749"
 }
